@@ -27,7 +27,7 @@ In the first Grooters book, Verity wakes up in a Dream World: the Geneva of 2061
 
 ## How it’s organised
 
-Each stop on the walk links to themes such as food, calm, construction, nature, mobility, beauty, leisure and relationships. Twenty-five themes are planned. Each one sets the vision of 2061 against the reality of today, and outlines the steps between them.
+Each stop on the walk links to themes such as food, calm, construction, nature, mobility, beauty, leisure and relationships. Twenty-six themes are planned. Each one sets the vision of 2061 against the reality of today, and outlines the steps between them.
 
 ## Where it comes from
 
