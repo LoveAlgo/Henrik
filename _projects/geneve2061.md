@@ -15,9 +15,9 @@ looking_for:
   - Time to write the remaining 22 themes
 website: https://geneve2061.ch/en/
 website_label: geneve2061.ch
-image: /assets/images/geneve2061.jpg
-image_alt: The Geneva 2061 homepage, headed “Post Tenebras Lux”, listing the
-  first stops of the 2061 walk with theme tags
+image: /assets/images/Geneve2061website.png
+image_alt: The Geneva 2061 homepage, headed “What will Geneva look like in
+  2061?”, listing the first stops of the 2061 walk with theme tags
 image_caption: The 2061 walk on geneve2061.ch
 image_full: false
 ---
