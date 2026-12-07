@@ -19,9 +19,24 @@ content:
       - { name: portrait_alt, label: Portrait description (for screen readers), type: string }
       - { name: vision_heading, label: Vision heading, type: string }
       - { name: vision_intro, label: Vision introduction, type: rich-text }
-      - { name: vision_image, label: Vision diagram, type: image }
-      - { name: vision_image_webp, label: Vision diagram (WebP; smaller file), type: image }
-      - { name: vision_alt, label: Vision diagram description (for screen readers and Google), type: text }
+      - { name: vision_title, label: Diagram title, type: string }
+      - { name: vision_subtitle, label: Diagram subtitle, type: text }
+      - name: vision_stages
+        label: Diagram stages
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Stage name, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Description, type: text }
+          - name: items
+            label: Lines
+            type: object
+            list: true
+            fields:
+              - { name: text, label: Text, type: string }
+              - { name: status, label: Status, type: select, options: { values: [done, in-progress, next] } }
+      - { name: vision_loop, label: Diagram loop text (under the stages), type: string }
       - { name: projects_heading, label: Projects heading, type: string }
       - { name: projects_intro, label: Projects introduction, type: rich-text }
       - { name: together_heading, label: Working together heading, type: string }

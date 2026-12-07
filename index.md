@@ -21,18 +21,70 @@ vision_intro: >-
   Research becomes stories, the stories become films and games, and all of it
   comes back into real life. What readers and real-world pilots teach me then
   feeds new research.
-vision_image: /assets/images/vision-pipeline.png
-vision_image_webp: /assets/images/vision-pipeline.webp
-vision_alt: >-
-  Diagram titled 'Imagine the world we want, then work backwards', showing four
-  stages. 1 Research: Rethink Everything, a book rethinking 100+ areas of life,
-  plus algorithms matching people with places, partners and careers. 2 Story:
-  The Grooters saga, six friends and eighteen Dream Worlds; Books 1 and 2
-  published, Book 3 written, Book 4 half written. 3 Screen and play: films,
-  games and more, including a visual companion, soundtrack, AI film trailer and
-  a planned card game. 4 Real life: urban planning projects, workshops, courses,
-  coaching and pilot communities. An arrow leads from real life back to
-  research.
+vision_title: "Imagine the world we want, then work backwards"
+vision_subtitle: "A research-to-story pipeline: rethinking how we live, and sharing it through stories people can enter"
+vision_stages:
+  - label: "Research"
+    title: "Rethink Everything"
+    text: "A 300-page book rethinking 100+ areas of life, plus algorithms matching people with places, partners and careers"
+    items:
+      - text: "Book written (2023)"
+        status: done
+      - text: "Place algorithm"
+        status: in-progress
+      - text: "Love algorithm"
+        status: in-progress
+      - text: "Career algorithm"
+        status: next
+      - text: "Ongoing research notes"
+        status: in-progress
+  - label: "Story"
+    title: "The Grooters saga"
+    text: "Six friends, eighteen Dream Worlds: the ideas lived out as science fiction for grown-ups"
+    items:
+      - text: "Books 1–2 published"
+        status: done
+      - text: "Book 1 in French"
+        status: done
+      - text: "Book 3 written"
+        status: in-progress
+      - text: "Book 4 half written"
+        status: in-progress
+      - text: "Books 5–6"
+        status: next
+  - label: "Screen & play"
+    title: "Films, games, more"
+    text: "The same worlds made visible, audible and playable"
+    items:
+      - text: "Visual companion, soundtrack"
+        status: done
+      - text: "Siblings game"
+        status: done
+      - text: "AI film trailer"
+        status: done
+      - text: "Full AI films or series"
+        status: next
+      - text: "Grooters card game"
+        status: next
+      - text: "Interactive short stories"
+        status: next
+      - text: "Collaborative worldbuilding"
+        status: next
+  - label: "Real life"
+    title: "Lives improved"
+    text: "Readers rethink their own lives: meaning, belonging, love, the place they live"
+    items:
+      - text: "Urban planning projects"
+        status: in-progress
+      - text: "Workshops and talks"
+        status: next
+      - text: "Courses, online and offline"
+        status: next
+      - text: "Coaching and mentoring"
+        status: next
+      - text: "Pilot communities"
+        status: next
+vision_loop: "What readers and real-world pilots teach us feeds new research"
 projects_heading: My projects
 projects_intro: >-
   Each project sits at one stage of the pipeline above, from research to real
