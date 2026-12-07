@@ -1,14 +1,17 @@
 ---
 title: Geneva 2061
 order: 4
-theme: Urban planning
-summary: A walk through Geneva in 2061, imagined in Grooters Book 1, that asks
-  at every stop how the real city could get there from today.
 stage: real-life
+stage_label: Real life
+theme: Urban planning
+summary: >-
+  A walk through Geneva in 2061, imagined in Grooters Book 1, that asks at every
+  stop how the real city could get there from today.
 progress:
   - Website live in English and French
-  - 3 of 25 themes written
-  - Content from my unpublished manuscript Rethink Everything (2023) being
+  - 4 of 26 themes written
+  - >-
+    Content from my unpublished manuscript Rethink Everything (2023) being
     adapted
 looking_for:
   - Funding
@@ -16,11 +19,11 @@ looking_for:
 website: https://geneve2061.ch/en/
 website_label: geneve2061.ch
 image: /assets/images/Geneve2061.ch.png
-image_alt: The Geneva 2061 homepage, headed “What will Geneva look like in
-  2061?”, listing the first stops of the 2061 walk with theme tags
+image_alt: >-
+  The Geneva 2061 homepage, headed “What will Geneva look like in 2061?”,
+  listing the first stops of the 2061 walk with theme tags
 image_caption: The 2061 walk on geneve2061.ch
 image_full: false
-stage_label: "Real life"
 ---
 *Post tenebras lux*: after darkness, light. Geneva’s current motto inspired this project about the city’s future.
 
