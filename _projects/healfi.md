@@ -4,7 +4,7 @@ order: 6
 theme: Holistic health
 summary: A framework that treats health as a whole life, from nutrition and
   exercise to work, finances and relationships.
-stage: Live, update planned
+stage: real-life
 progress:
   - Original website online at healfi.me, first built about 20 years ago
   - Website update needed
@@ -19,6 +19,7 @@ image_alt: The Healfi framework, a central circle surrounded by twelve coloured
   shapes, each labelled with an area of life
 image_caption: The Healfi framework, with the person at the centre
 image_full: true
+stage_label: "Real life"
 ---
 Healfi looks at health as a whole life rather than the absence of illness. Its framework puts the person at the centre, surrounded by twelve areas that shape wellbeing: nutrition, exercise, mindset, time, fun, environment, feng shui, work, finances, helping others, other people, and a life partner.
 

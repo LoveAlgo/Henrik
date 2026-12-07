@@ -17,6 +17,8 @@ layout: default
   </div>
 </section>
 
+{% include vision.html %}
+
 <section class="projects wrap" id="projects">
   <div class="section-head">
     <h2>{{ page.projects_heading }}</h2>
@@ -30,6 +32,7 @@ layout: default
       </a>
       <div class="entry__body">
         <p class="theme">{{ p.theme }}</p>
+        {% if p.stage_label %}<p class="entry__stage">{{ p.stage_label }}</p>{% endif %}
         <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
         <p>{{ p.summary }}</p>
         <dl class="facts">

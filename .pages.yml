@@ -17,6 +17,11 @@ content:
       - { name: intro, label: Introduction text, type: rich-text }
       - { name: portrait, label: Portrait photo, type: image }
       - { name: portrait_alt, label: Portrait description (for screen readers), type: string }
+      - { name: vision_heading, label: Vision heading, type: string }
+      - { name: vision_intro, label: Vision introduction, type: rich-text }
+      - { name: vision_image, label: Vision diagram, type: image }
+      - { name: vision_image_webp, label: Vision diagram (WebP; smaller file), type: image }
+      - { name: vision_alt, label: Vision diagram description (for screen readers and Google), type: text }
       - { name: projects_heading, label: Projects heading, type: string }
       - { name: projects_intro, label: Projects introduction, type: rich-text }
       - { name: together_heading, label: Working together heading, type: string }
@@ -52,6 +57,8 @@ content:
     fields:
       - { name: title, label: Project name, type: string, required: true }
       - { name: order, label: Position on the home page (1 = first), type: number }
+      - { name: stage, label: Stage, type: select, options: { values: [research, story, real-life] } }
+      - { name: stage_label, label: Stage label (shown on the card), type: string }
       - { name: theme, label: Theme, type: string }
       - { name: summary, label: Short description (home page and page intro), type: text }
       - { name: stage, label: Stage, type: string }

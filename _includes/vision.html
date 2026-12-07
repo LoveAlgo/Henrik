@@ -1,0 +1,33 @@
+{% comment %}
+  Vision diagram on the home page, between the intro and "My projects".
+  Text, image and description are edited in Pages CMS (Home page).
+  The styles at the bottom also cover the stage label on each project card.
+{% endcomment %}
+{% if page.vision_image %}
+<section class="vision wrap" id="vision" aria-labelledby="vision-heading">
+  {% if page.vision_heading %}<h2 id="vision-heading">{{ page.vision_heading }}</h2>{% endif %}
+  {% if page.vision_intro %}<div class="prose vision__intro">{{ page.vision_intro | markdownify }}</div>{% endif %}
+  <figure class="vision__figure">
+    <a href="{{ page.vision_image | relative_url }}" title="Open the diagram full size">
+      <picture>
+        {% if page.vision_image_webp %}<source srcset="{{ page.vision_image_webp | relative_url }}" type="image/webp">{% endif %}
+        <img src="{{ page.vision_image | relative_url }}" alt="{{ page.vision_alt }}" width="2000" height="1125" loading="lazy">
+      </picture>
+    </a>
+    <figcaption class="vision__hint">Tap the diagram to open it full size.</figcaption>
+  </figure>
+</section>
+{% endif %}
+<style>
+  .vision { padding-block: 3rem 1rem; }
+  .vision h2 { margin-bottom: .75rem; }
+  .vision__intro { max-width: 42rem; margin-bottom: 1.5rem; }
+  .vision__figure { margin: 0; }
+  .vision__figure a { display: block; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 1px 3px rgba(80, 45, 30, .08), 0 8px 24px rgba(80, 45, 30, .08); }
+  .vision__figure img { display: block; width: 100%; height: auto; }
+  .vision__hint { display: none; font-size: .875rem; font-style: italic; margin-top: .6rem; opacity: .75; }
+  @media (max-width: 720px) { .vision__hint { display: block; } }
+  .entry__stage { margin: 0 0 .35rem; font-size: .75rem; font-weight: 700;
+    letter-spacing: .14em; text-transform: uppercase; color: #4F6B4A; }
+</style>

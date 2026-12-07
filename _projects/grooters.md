@@ -1,10 +1,10 @@
 ---
 title: Grooters
-order: 1
+order: 3
 theme: Narrative, dreams and future societies
 summary: A science-fiction saga for grown-ups with unfinished dreams. Six
   friends, eighteen Dream Worlds, and a film adaptation made entirely with AI.
-stage: Two books published, film in development
+stage: story
 progress:
   - Book 1 published in English and French
   - Book 2 published in English
@@ -23,6 +23,7 @@ image_alt: The six Grooters in evening wear in a ballroom under chandeliers,
   with the title Grooters and the line “Six friends. Eighteen Dream Worlds. The
   life still waiting for you.”
 image_caption: The six Grooters, from thegrooters.com
+stage_label: "Story, screen & play"
 ---
 Grooters is a science-fiction saga for grown-ups with unfinished dreams. It follows six friends through eighteen Dream Worlds, and asks what the life still waiting for each of us could look like.
 

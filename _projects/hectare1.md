@@ -3,7 +3,7 @@ title: Hectare 1
 order: 7
 theme: Family homesteads and ecovillages
 summary: A structured guide for families who want to create a self-sufficient homestead on one hectare of land, from the first plan to the village around it.
-stage: Structure built, content to be written
+stage: real-life
 progress:
   - Website online at hectare1.wordpress.com, first built in 2016
   - Eight main sections and more than 180 categories, in a dropdown menu up to four levels deep
@@ -17,6 +17,7 @@ image: /assets/images/hectare1.jpg
 image_alt: The Hectare1 website, with a forest header and its menu open at Garden, then Landscaping, showing subcategories such as Bridges, Lawn and Pond
 image_caption: The Hectare1 menu, opened at Garden, then Landscaping
 image_full: true
+stage_label: "Real life"
 ---
 Creating a family homestead is one of the most complex projects a family can take on. Hectare 1 helps people plan and build one: a home on a hectare of land, designed to feed, house and sustain a family for generations.
 
